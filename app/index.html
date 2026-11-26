@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Atlas Angka: Indonesia's population, economy, prices and 38 provinces in clear, sourced figures and interactive charts.">
+<meta name="color-scheme" content="light dark">
+<title>Atlas Angka · Indonesia in numbers</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23c4302b'/%3E%3Cpath d='M7 23V13M13 23V8M19 23v-7M25 23V11' stroke='%23fff8ef' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/parts.css">
+<script>
+  // Set the theme before the first paint, so the page never flashes the wrong one.
+  try {
+    var t = localStorage.getItem('atlas.theme') || 'system';
+    if (t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.dataset.theme = 'dark';
+  } catch (e) {}
+</script>
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<svg width="0" height="0" class="sprite" aria-hidden="true">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.6-3.6 3-5.5 6-5.5s5.4 1.9 6 5.5"/><circle cx="17" cy="9" r="2.4"/><path d="M16.5 14c2.3.2 3.9 1.9 4.5 4.6"/></symbol>
+  <symbol id="i-growth" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 7-8"/><path d="M15 7h5v5"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.4"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-8.6-9.6C2.7 7 5 4.5 7.8 4.5c1.8 0 3.2 1 4.2 2.5 1-1.5 2.4-2.5 4.2-2.5 2.8 0 5.1 2.5 4.4 5.9C19.5 15.4 12 20 12 20z"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><rect x="3" y="4" width="5" height="5" rx="1"/><rect x="10" y="4" width="5" height="5" rx="1"/><rect x="10" y="11" width="5" height="5" rx="1"/><rect x="17" y="11" width="4" height="5" rx="1"/><rect x="3" y="11" width="5" height="9" rx="1"/></symbol>
+  <symbol id="i-compare" viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-7"/><path d="M3 20h18"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l2 6.5L20.5 12 14 14l-2 7-2-7-6.5-2L10 9.5z"/></symbol>
+</svg>
+<a class="skip" href="#view">Skip to content</a>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#/overview" aria-label="Atlas Angka, Indonesia in numbers — home">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7"/><path d="M7 23V13M13 23V8M19 23v-7M25 23V11"/></svg>
+      <span><b>Atlas Angka</b><small>Indonesia in numbers</small></span></a>
+    <div class="search" role="search">
+      <label for="search" class="sr-only">Search provinces, cities and indicators</label>
+      <svg class="i" aria-hidden="true"><use href="#i-search"></use></svg>
+      <input id="search" type="search" placeholder="Search a province, city or indicator" autocomplete="off"
+        role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list">
+      <kbd aria-hidden="true">/</kbd>
+      <ul id="search-results" class="results" role="listbox" aria-label="Search results" hidden></ul>
+    </div>
+    <button type="button" id="theme" class="theme-btn"><svg class="i" aria-hidden="true"><use href="#i-sun"></use></svg><span>System</span></button>
+  </div>
+  <nav id="nav" class="nav" aria-label="Sections"></nav>
+</header>
+<main id="view" class="view" tabindex="-1"><p class="loading">Loading the figures…</p></main>
+<footer class="foot">
+  <p><b>Atlas Angka</b> is an independent site. Figures from BPS – Statistics Indonesia, Bank Indonesia and the World Bank; see <a href="#/sources">Sources & methods</a>. Works offline: nothing is fetched from anywhere else.</p>
+</footer>
+<noscript><p class="noscript">Atlas Angka needs JavaScript to draw its charts and tables.</p></noscript>
+</body>
+</html>
